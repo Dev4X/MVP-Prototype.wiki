@@ -13,3 +13,9 @@ fix - https://github.com/Dev4X/MVP-Prototype/blob/master/platforms/android/Cordo
 getting "Failure [INSTALL_FAILED_UPDATE_INCOMPATIBLE]"?  Uninstall the app from the device - it's because it's already installed.
 
 answer: http://stackoverflow.com/questions/11891848/install-failed-update-incompatible-when-i-try-to-install-compiled-trebuchet-apk
+
+## June 10
+https://sites.google.com/site/dev4xmoonshoteducationproject/home-page/how---technology/platform-architecture
+<br/>
+dev4x events: https://groups.google.com/forum/#!topic/dev4x---moonshot-education-project/jAzXWTHAbdU
+dev4x forum: https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!forum/dev4x---moonshot-education-project
