@@ -25,3 +25,32 @@ dev4x forum: https://groups.google.com/forum/?utm_medium=email&utm_source=footer
 relational vs document : http://docs.couchbase.com/developer/dev-guide-3.0/compare-docs-vs-relational.html
 <br/>
 relational vs graph (3 great answers) : http://stackoverflow.com/questions/13046442/comparision-of-relational-databases-and-graph-databases
+<br/><br/>
+Summary:<br/>
+relational:<br/>
+pros:<br/>
+1.) memory efficient<br/>
+2.) fast lookup (indexed) - apparently this changes when the db gets too large<br/>
+cons:<br/>
+1.) adding new fields requires db schema change which means a system outage<br/>
+2.) query latency goes up along with the size of the database as a whole<br/>
+<br/>
+document:<br/>
+pros:<br/>
+1.) useful when the data being stored is not static - no schema changes, no outages<br/>
+cons:<br/>
+1.) more data replication than relational - not memory efficient<br/>
+<br/>
+graph:<br/>
+pros:<br/>
+1.) useful when relationships are first-class - query latency is proportional to how much of the graph you want to search, not the size of the whole database
+cons:<br/>
+1.) very slow when needing to query deep portions of a graph<br/>
+2.) not as memory efficient - the relationships between individual nodes must be stored<br/>
+<br/>
+key-value stores:<br/>
+TBD<br/>
+<br/>
+Wide-column stores:<br/>
+TBD<br/>
+<br/>
