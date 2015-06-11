@@ -21,7 +21,7 @@ dev4x events: https://groups.google.com/forum/#!topic/dev4x---moonshot-education
 dev4x forum: https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!forum/dev4x---moonshot-education-project
 <br/>
 <br/>
-**Context storage**
+**Content storage**<br/>
 relational vs document : http://docs.couchbase.com/developer/dev-guide-3.0/compare-docs-vs-relational.html
 <br/>
 relational vs graph (3 great answers) : http://stackoverflow.com/questions/13046442/comparision-of-relational-databases-and-graph-databases
