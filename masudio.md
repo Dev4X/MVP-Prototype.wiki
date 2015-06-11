@@ -21,7 +21,7 @@ dev4x events: https://groups.google.com/forum/#!topic/dev4x---moonshot-education
 dev4x forum: https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!forum/dev4x---moonshot-education-project
 <br/>
 <br/>
-**Content storage**<br/>
+###Content storage<br/>
 relational vs document : http://docs.couchbase.com/developer/dev-guide-3.0/compare-docs-vs-relational.html
 <br/>
 relational vs graph (3 great answers) : http://stackoverflow.com/questions/13046442/comparision-of-relational-databases-and-graph-databases
@@ -54,3 +54,5 @@ TBD<br/>
 Wide-column stores:<br/>
 TBD<br/>
 <br/>
+**Summary**<br/>
+It seems like relational storage would be useful for something like storing profile data - it's structured.  Name, age, birthdate, etc.  Also, because we're dealing with limited storage space and no servers ever (GLEXP requirement), we need to be memory efficient, which is another reason to use relational.  I do think that document-based DBs will come in handy here for data where we don't know what we'll want to store - e.g. I could see an app built by a 3rd party wanting to send us (the platform) data about the users interactions that we didn't know we wanted, like how long it took them to do a set of math problems.  However, because we don't care so much about downtime (it's not a live website) and for the above reasons, we should stick with relational for most cases.  As for graph storage, I can see it being used for friend-storage ala facebook, to store the relationships between different apps/games and which one the user has 'earned' the right to play.  I don't imagine this being a lot of data at first, but it could scale if we really want to do K-12,college and beyond, so it may be the right way to go.
