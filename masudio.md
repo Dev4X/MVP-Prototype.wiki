@@ -1,19 +1,3 @@
-## June 4
-Getting "cannot find symbol class ClientCertRequest"? Build by using API level to 21, but when you 'run' (from Android Studio), change to API level 19 so that it doesn't error out when trying to run on the DragonTouch, which is API level 19.  (That's kinda weird).
-
-Change API level in these 3 files:<br/>
-1.) platforms/android/AndroidManifest.xml
-2.) platforms/android/CordovaLib/AndroidManifest.xml
-3.) platforms/android/project.properties
-
-answer: http://stackoverflow.com/a/29728706<br/>
-fix - https://github.com/Dev4X/MVP-Prototype/blob/master/platforms/android/CordovaLib/project.properties#L13 (should say 22)
-
-
-getting "Failure [INSTALL_FAILED_UPDATE_INCOMPATIBLE]"?  Uninstall the app from the device - it's because it's already installed.
-
-answer: http://stackoverflow.com/questions/11891848/install-failed-update-incompatible-when-i-try-to-install-compiled-trebuchet-apk
-
 ## June 10
 https://sites.google.com/site/dev4xmoonshoteducationproject/home-page/how---technology/platform-architecture
 <br/>
@@ -56,3 +40,20 @@ TBD<br/>
 <br/>
 **Summary**<br/>
 It seems like relational storage would be useful for something like storing profile data - it's structured.  Name, age, birthdate, etc.  Also, because we're dealing with limited storage space and no servers ever (GLEXP requirement), we need to be memory efficient, which is another reason to use relational.  I do think that document-based DBs will come in handy here for data where we don't know what we'll want to store - e.g. I could see an app built by a 3rd party wanting to send us (the platform) data about the users interactions that we didn't know we wanted, like how long it took them to do a set of math problems.  However, because we don't care so much about downtime (it's not a live website) and for the above reasons, we should stick with relational for most cases.  As for graph storage, I can see it being used for friend-storage ala facebook, to store the relationships between different apps/games and which one the user has 'earned' the right to play.  I don't imagine this being a lot of data at first, but it could scale if we really want to do K-12,college and beyond, so it may be the right way to go.
+
+## June 4
+Getting "cannot find symbol class ClientCertRequest"? Build by using API level to 21, but when you 'run' (from Android Studio), change to API level 19 so that it doesn't error out when trying to run on the DragonTouch, which is API level 19.  (That's kinda weird).
+
+Change API level in these 3 files:<br/>
+1.) platforms/android/AndroidManifest.xml
+2.) platforms/android/CordovaLib/AndroidManifest.xml
+3.) platforms/android/project.properties
+
+answer: http://stackoverflow.com/a/29728706<br/>
+fix - https://github.com/Dev4X/MVP-Prototype/blob/master/platforms/android/CordovaLib/project.properties#L13 (should say 22)
+
+
+getting "Failure [INSTALL_FAILED_UPDATE_INCOMPATIBLE]"?  Uninstall the app from the device - it's because it's already installed.
+
+answer: http://stackoverflow.com/questions/11891848/install-failed-update-incompatible-when-i-try-to-install-compiled-trebuchet-apk
+
