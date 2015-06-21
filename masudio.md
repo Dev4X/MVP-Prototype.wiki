@@ -1,3 +1,9 @@
+## June 21
+K-V Stores : e.g. Redis
+Document databases: e.g. MongoDB
+Columnar stores: e.g. Cassandra
+Graph databases: e.g. Neo4j
+
 ## June 10
 https://sites.google.com/site/dev4xmoonshoteducationproject/home-page/how---technology/platform-architecture
 <br/>
